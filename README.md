@@ -3,7 +3,7 @@
 
 ### Objectif : 
 
-Analyser les besoins d’une entreprise à partir des historique de transactions venant de 4 sources differentees (Gombe, Limete,           Matete et Lemba) et proposer un architecture d’un système Data et IA avant son développement 
+Analyser les besoins d’une entreprise à partir des historique de transactions venant de 4 sources differentees (Gombe, Limete, Matete et Lemba) et proposer un architecture d’un système Data et IA avant son développement pour répondre aux besoins de la direction générale.
 
   Pour réaliser notre projet d'ingénierie de données (Data Enginnering), nous avons utilisé l'architecture Médaillon. il permet d'organiser les données en couches successives de qualité et de préparation 
   * La couche Bronze contient les données reçues depuis les sources, généralement avec un minimum de modifications.
