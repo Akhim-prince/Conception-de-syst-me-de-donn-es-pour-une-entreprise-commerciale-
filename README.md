@@ -60,3 +60,5 @@ Explorer, contrôler et nettoyer les données consolidées des quatre magasins :
 4. Identifier et traiter les valeurs manquantes.
 5. Détecter et corriger les anomalies (quantités, prix, remises, dates).
 6. Enregistrer les données préparées dans la couche Silver.
+
+### N.B.: Avant de nettoyer ou supprimer les données d'une entreprise, faut bien le connaitre et étudier l'environnement.
