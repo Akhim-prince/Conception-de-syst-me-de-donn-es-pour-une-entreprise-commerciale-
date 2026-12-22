@@ -37,8 +37,7 @@ Données:
                                                                    Historique_Limete_12_Mois.CSV;
 Pipeline du projet : 
 
-  * tout le workflow est implémenté dans le notebook : 01_importation_data.ipynb;
-  * le fichier CSV créé du Bronze après consolidation,  se trouver dans le dossier : Bronze/ ventes_bronze.csv
+  * tout le workflow est implémenté dans le notebook : 01_importation_data.ipynb; et le fichier CSV créé du Bronze après consolidation,  se trouver dans le dossier : Bronze/ ventes_bronze.csv
 
 l'objectif de ce couche est de :  
 
