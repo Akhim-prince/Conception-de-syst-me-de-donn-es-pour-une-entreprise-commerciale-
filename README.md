@@ -16,29 +16,33 @@ l'idée est de créer un data Warehouse pour centraliser les données de l'entre
 * Portée : se concentrer uniquement sur le dernier ensemble de données
 
 Environnements et Installation:
-    * Python : langage de Programmation
-    * Visual Studio Code : Editeur des codes
-    * PostgreSQL : Système de Gestion de Base de Données
-    * SQL : langage de Base de données
-    * Packages principaux:
-        * Jupyter        * Openpyxl
-        * Pandas 
-        * matplotlib
+
+  * Python : langage de Programmation
+  * Visual Studio Code : Editeur des codes
+  * PostgreSQL : Système de Gestion de Base de Données
+  * SQL : langage de Base de données
+  * Packages principaux:
+    * Jupyter        * Openpyxl
+    * Pandas         * matplotlib
     
 # 1. Création de la couche Bronze (Chargement des données)
 
 Données:
-    * Source -> dataset << Historique_Gombe_12_Mois; Historique_Lemba_12_Mois; Historique_Matete_12_Mois; Historique_Limete_12_Mois >>
-    * Fichier Brut -> lab_Data/smart_retail_congo/data/historiques/Historique_Gombe_12_Mois.CSV
-                                                                   Historique_Lemba_12_Mois.CSV
-                                                                   Historique_Matete_12_Mois.CSV
-                                                                   Historique_Limete_12_Mois.CSV
+
+  * Source -> dataset << Historique_Gombe_12_Mois; Historique_Lemba_12_Mois; Historique_Matete_12_Mois; Historique_Limete_12_Mois >>
+
+  * Fichier Brut -> lab_Data/smart_retail_congo/data/historiques/Historique_Gombe_12_Mois.CSV;
+                                                                   Historique_Lemba_12_Mois.CSV;
+                                                                   Historique_Matete_12_Mois.CSV;
+                                                                   Historique_Limete_12_Mois.CSV;
 Pipeline du projet : 
-    * tout le workflow est implémenté dans le notebook : 01_importation_data.ipynb;
-    * le fichier CSV créé du Bronze après consolidation,  se trouver dans le dossier : Bronze/ ventes_bronze.csv
+
+  * tout le workflow est implémenté dans le notebook : 01_importation_data.ipynb;
+  * le fichier CSV créé du Bronze après consolidation,  se trouver dans le dossier : Bronze/ ventes_bronze.csv
 
 l'objectif de ce couche est de :  
-    * charger les données et lire les fichiers brut de 4 magasins;
-    * Consolider les données de différents magains;
-    * vérifier les données sans porté la modification
-    * puis enregistrer
+
+  * charger les données et lire les fichiers brut de 4 magasins;
+  * Consolider les données de différents magains;
+  * vérifier les données sans porté la modification
+  * puis enregistrer
