@@ -10,7 +10,20 @@ Objectif : * Analyser les besoins d’une entreprise à partir des historique de
 
 l'idée est de créer un data Warehouse pour centraliser les données de l'entreprise venant des différents Magasins  et facilité une très bonne Analyse de données. 
 
-# source de données: Importer les données venant de 4 magasins sous csv;
-# Intégration : combiner les 4 sources en un seul Modèle de données unique et convivial, conçu pour des requêtes analytiques;
+* source de données: Importer les données venant de 4 magasins sous csv;
+* Intégration : combiner les 4 sources en un seul Modèle de données unique et convivial, conçu pour des requêtes analytiques;
+* qualité de données : Nettoyer et résoudre les problèmes de qualité des données avant l'analyse;
+* Portée : se concentrer uniquement sur le dernier ensemble de données
+
+Environnements et Installation:
+    * Python : langage de Programmation
+    * Visual Studio Code : Editeur des codes
+    * PostgreSQL : Système de Gestion de Base de Données
+    * SQL : langage de Base de données
+    * Packages principaux:
+        * Jupyter        * Openpyxl
+        * Pandas 
+        * matplotlib
+    
 
     
